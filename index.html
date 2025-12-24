@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Самей — интернет-кофейня</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* Embedded CSS for specific animations */
+        .floating-coffee {
+            animation: float 3.2s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-16px); }
+            100% { transform: translateY(0); }
+        }
+
+        .coffee-glow {
+            filter: drop-shadow(0 0 10px rgba(199, 110, 30, 0.5));
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===== HERO SECTION ===== -->
+<header class="hero">
+    <!-- Brand title -->
+    <div class="brand-title">Самей</div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <ul class="nav-list">
+            <li><a href="index.html" class="active"><i class="fas fa-home"></i> Главная</a></li>
+            <li><a href="menu.html"><i class="fas fa-coffee"></i> Меню</a></li>
+            <li><a href="about.html"><i class="fas fa-info-circle"></i> О нас</a></li>
+            <li><a href="events.html"><i class="fas fa-calendar-alt"></i> События</a></li>
+            <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+            <li><a href="contacts.html"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+        </ul>
+    </nav>
+
+    <!-- Grid layout -->
+    <div class="hero-grid">
+        <!-- Left decorative zone -->
+        <div class="hero-left"></div>
+
+        <!-- Central card -->
+        <div class="hero-content">
+            <h1>
+                Интернет-кофейня<br>
+                <span>«Самей»</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Яркий вкус, аромат и уют<br>
+                в каждой чашке
+            </p>
+
+            <a href="menu.html" class="btn">
+                <i class="fas fa-coffee"></i> Заказать кофе
+            </a>
+
+            <!-- Cafe photos -->
+            <div class="cafe-photos">
+                <div class="photo-item">
+                    <img src="images/cafe1.jpg" alt="Интерьер кофейни Самей">
+                    <div class="photo-label">Уютный интерьер</div>
+                </div>
+                <div class="photo-item">
+                    <img src="images/cafe2.jpg" alt="Наши гости">
+                    <div class="photo-label">Наши гости</div>
+                </div>
+                <div class="photo-item">
+                    <img src="images/cafe3.jpg" alt="Барная стойка">
+                    <div class="photo-label">Профессиональная стойка</div>
+                </div>
+                <div class="photo-item">
+                    <img src="images/cafe4.jpg" alt="Кофе в кофейне">
+                    <div class="photo-label">Идеальный кофе</div>
+                </div>
+            </div>
+
+            <!-- Quick info -->
+            <div class="quick-info">
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h3>Режим работы</h3>
+                        <p>Пн-Пт: 8:00-23:00<br>Сб-Вс: 9:00-00:00</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Адрес</h3>
+                        <p>г. Воронеж, просп. Революции, д. 53</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right coffee image -->
+        <div class="hero-image">
+            <img src="images/coffee.png" alt="Чашка кофе" class="floating-coffee coffee-glow">
+            <div class="coffee-shadow"></div>
+        </div>
+    </div>
+</header>
+
+<!-- ===== FEATURES SECTION ===== -->
+<section class="features">
+    <div class="container">
+        <h2 class="section-title">Почему выбирают нас</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+                <h3>Качественный кофе</h3>
+                <p>Отборные зерна из лучших регионов мира</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-seedling"></i>
+                </div>
+                <h3>Экологично</h3>
+                <p>Используем биоразлагаемую посуду</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>С любовью</h3>
+                <p>Каждый напиток готовится с душой</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-wifi"></i>
+                </div>
+                <h3>Бесплатный Wi-Fi</h3>
+                <p>Быстрый интернет для работы и отдыха</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-mug-hot"></i> Самей
+            </div>
+            <div class="footer-info">
+                <p>© 2025 Интернет-кофейня «Самей»</p>
+                <p>Сделано с <i class="fas fa-heart" style="color: #ff6b6b;"></i> к кофе</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-nav">
+            <a href="index.html">Главная</a>
+            <a href="menu.html">Меню</a>
+            <a href="about.html">О нас</a>
+            <a href="events.html">События</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+    </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="js/main.js"></script>
+<script>
+    // Embedded JavaScript for specific functionality
+    document.addEventListener('DOMContentLoaded', function() {
+        // Animate coffee on hover
+        const coffeeImg = document.querySelector('.floating-coffee');
+        coffeeImg.addEventListener('mouseenter', function() {
+            this.style.animation = 'float 1.5s ease-in-out infinite';
+        });
+        coffeeImg.addEventListener('mouseleave', function() {
+            this.style.animation = 'float 3.2s ease-in-out infinite';
+        });
+
+        // Update year in footer
+        document.querySelector('footer p').innerHTML = `© ${new Date().getFullYear()} Интернет-кофейня «Самей»`;
+    });
+</script>
+
+</body>
+</html>

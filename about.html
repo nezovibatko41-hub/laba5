@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас | Кофейня Самей</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Исправления для страницы "О нас" */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .team-member {
+            text-align: center;
+            padding: 15px;
+            background: #fffaf0;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+        }
+
+        .team-photo {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 15px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid #c76e1e;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .team-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .team-member:hover .team-photo img {
+            transform: scale(1.1);
+        }
+
+        .team-member h3 {
+            color: #2b1a12;
+            margin-bottom: 5px;
+            font-size: 18px;
+        }
+
+        .team-member p {
+            color: #c76e1e;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* Исправления для статистики */
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: 700;
+            color: #c76e1e;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* Фото кофейни */
+        .about-photo {
+            margin-top: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-photo img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .about-photo:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Исправления для hero-секции */
+        .page-hero-content {
+            padding-bottom: 60px;
+        }
+
+        .hero-achievements {
+            margin-top: 30px;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .team-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 15px;
+            }
+
+            .team-photo {
+                width: 120px;
+                height: 120px;
+            }
+
+            .about-stats {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .stat-number {
+                font-size: 28px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .team-grid {
+                grid-template-columns: 1fr;
+                max-width: 300px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="page-hero">
+    <div class="brand-title">Самей</div>
+    <nav class="nav">
+        <ul class="nav-list">
+            <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+            <li><a href="menu.html"><i class="fas fa-coffee"></i> Меню</a></li>
+            <li><a href="about.html" class="active"><i class="fas fa-info-circle"></i> О нас</a></li>
+            <li><a href="events.html"><i class="fas fa-calendar-alt"></i> События</a></li>
+            <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+            <li><a href="contacts.html"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-hero-content">
+        <h1>Наша история</h1>
+        <p>С 2018 года мы создаем пространство, где каждый найдет свой идеальный кофе и уютную атмосферу для работы, встреч и отдыха.</p>
+
+        <div class="hero-quote">
+            <i class="fas fa-quote-left"></i>
+            <p>"Самей" — не просто кофейня, это место, где рождаются идеи и встречаются души</p>
+            <div class="quote-author">— Основатель кофейни</div>
+        </div>
+
+        <div class="hero-achievements">
+            <div class="achievement">
+                <i class="fas fa-trophy"></i>
+                <span>Лучшая кофейня 2023</span>
+            </div>
+            <div class="achievement">
+                <i class="fas fa-users"></i>
+                <span>1500+ постоянных гостей</span>
+            </div>
+            <div class="achievement">
+                <i class="fas fa-heart"></i>
+                <span>98% довольных клиентов</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="content-section">
+    <div class="container">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Наша история</h2>
+                <p>Кофейня "Самей" была основана в 2018 году в самом сердце Воронежа. Название "Самей" происходит от старорусского слова, означающего "самый лучший". Именно таким мы хотим быть для наших гостей — самым лучшим местом для встреч, работы и отдыха.</p>
+
+                <p>Начав с маленького зала на 20 мест, сегодня мы радуем гостей уютной атмосферой, качественным кофе и внимательным обслуживанием. За 5 лет работы мы стали любимым местом для студентов, фрилансеров и всех ценителей хорошего кофе.</p>
+
+                <h2>Наша философия</h2>
+                <p>Мы верим, что хороший кофе — это искусство. Каждая чашка должна быть идеальной, от выбора зерен до момента подачи. Мы работаем только с проверенными поставщиками, используем современное оборудование и постоянно обучаем наших бариста.</p>
+
+                <p>Для нас важно не только качество кофе, но и атмосфера. Мы создали пространство, где каждый может чувствовать себя комфортно — работать за ноутбуком, встречаться с друзьями или просто наслаждаться моментом с чашкой хорошего кофе.</p>
+
+                <h2>Наша команда</h2>
+                <p>В нашей команде работают профессиональные бариста, прошедшие обучение у ведущих кофейных экспертов. Каждый из нас искренне любит кофе и с радостью делится своими знаниями с гостями.</p>
+
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="team-photo">
+                            <img src="images/team-anna.jpg" alt="Анна - главный бариста">
+                        </div>
+                        <h3>Анна</h3>
+                        <p>Главный бариста</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo">
+                            <img src="images/team-dmitry.jpg" alt="Дмитрий - бариста">
+                        </div>
+                        <h3>Дмитрий</h3>
+                        <p>Бариста</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo">
+                            <img src="images/team-maria.jpg" alt="Мария - кондитер">
+                        </div>
+                        <h3>Мария</h3>
+                        <p>Кондитер</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-stats">
+                <div class="stat-card">
+                    <div class="stat-number" data-count="5">5</div>
+                    <div class="stat-label">лет работы</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="1500">1500</div>
+                    <div class="stat-label">постоянных гостей</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="25">25</div>
+                    <div class="stat-label">видов кофе</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="12">12</div>
+                    <div class="stat-label">сотрудников</div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-mug-hot"></i> Самей
+            </div>
+            <div class="footer-info">
+                <p>© 2025 Интернет-кофейня «Самей»</p>
+                <p>Сделано с <i class="fas fa-heart" style="color: #ff6b6b;"></i> к кофе</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-nav">
+            <a href="index.html">Главная</a>
+            <a href="menu.html">Меню</a>
+            <a href="about.html">О нас</a>
+            <a href="events.html">События</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+    // Анимация счетчиков
+    document.addEventListener('DOMContentLoaded', function() {
+        const counters = document.querySelectorAll('.stat-number');
+
+        counters.forEach(counter => {
+            const target = parseInt(counter.getAttribute('data-count'));
+            const current = parseInt(counter.textContent);
+
+            // Если счетчик уже показывает значение, не анимируем
+            if (current === target) return;
+
+            // Анимация счетчика
+            counter.textContent = '0';
+
+            const increment = target / 100;
+            let currentValue = 0;
+
+            const updateCounter = () => {
+                if (currentValue < target) {
+                    currentValue += increment;
+                    counter.textContent = Math.floor(currentValue);
+                    setTimeout(updateCounter, 20);
+                } else {
+                    counter.textContent = target;
+                }
+            };
+
+            // Запускаем анимацию при скролле
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        updateCounter();
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            observer.observe(counter);
+        });
+    });
+</script>
+</body>
+</html>

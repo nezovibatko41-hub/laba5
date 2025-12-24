@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Кофейня Самей</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .cafe-preview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0 30px;
+        }
+
+        .cafe-photo {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .cafe-photo:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+<header class="page-hero">
+    <div class="brand-title">Самей</div>
+    <nav class="nav">
+        <ul class="nav-list">
+            <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+            <li><a href="menu.html"><i class="fas fa-coffee"></i> Меню</a></li>
+            <li><a href="about.html"><i class="fas fa-info-circle"></i> О нас</a></li>
+            <li><a href="events.html"><i class="fas fa-calendar-alt"></i> События</a></li>
+            <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+            <li><a href="contacts.html" class="active"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-hero-content">
+        <h1>Мы всегда на связи</h1>
+        <p>Приходите в гости, звоните или пишите — мы рады каждому гостю и готовы ответить на все ваши вопросы.</p>
+
+        <div class="contact-highlights">
+            <div class="contact-highlight">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <h3>Приходите в гости</h3>
+                    <p>г. Воронеж, просп. Революции, д. 53</p>
+                </div>
+            </div>
+            <div class="contact-highlight">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h3>Позвоните нам</h3>
+                    <p>+7 (473) 123-45-67</p>
+                </div>
+            </div>
+            <div class="contact-highlight">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h3>Напишите письмо</h3>
+                    <p>coffee@samey.ru</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="working-hours">
+            <h3><i class="far fa-clock"></i> Часы работы</h3>
+            <p>Пн-Пт: 8:00-23:00 | Сб-Вс: 9:00-00:00</p>
+        </div>
+
+        <div class="hero-cta">
+            <a href="#contact-form" class="btn">
+                <i class="fas fa-comment-alt"></i> Написать сообщение
+            </a>
+            <a href="#map" class="btn btn-secondary">
+                <i class="fas fa-map"></i> Посмотреть на карте
+            </a>
+        </div>
+    </div>
+
+    <div class="contact-icons">
+        <i class="fab fa-whatsapp"></i>
+        <i class="fab fa-telegram"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-vk"></i>
+    </div>
+</header>
+
+<section class="content-section">
+    <div class="container">
+        <div class="contacts-content">
+            <div class="contact-blocks">
+                <div class="contact-block">
+                    <h3><i class="fas fa-map-marker-alt"></i> Адрес</h3>
+                    <div class="contact-item">
+                        <strong>г. Воронеж, просп. Революции, д. 53</strong>
+                        <p>Рядом с центральным парком, вход со стороны проспекта.</p>
+                    </div>
+
+                    <div class="cafe-preview">
+                        <img src="images/exterior.jpg" alt="Фасад кофейни" class="cafe-photo">
+                        <img src="images/inside-day.jpg" alt="Интерьер днем" class="cafe-photo">
+                        <img src="images/inside-evening.jpg" alt="Интерьер вечером" class="cafe-photo">
+                    </div>
+                </div>
+
+                <div class="contact-block">
+                    <h3><i class="fas fa-phone-alt"></i> Телефоны</h3>
+                    <div class="contact-item">
+                        <strong>Основной телефон</strong>
+                        <p><i class="fas fa-phone"></i> +7 (473) 123-45-67</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>WhatsApp</strong>
+                        <p><i class="fab fa-whatsapp"></i> +7 (900) 123-45-67</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Email</strong>
+                        <p><i class="fas fa-envelope"></i> coffee@samey.ru</p>
+                    </div>
+                </div>
+
+                <div class="contact-block">
+                    <h3><i class="far fa-clock"></i> Часы работы</h3>
+                    <div class="contact-item">
+                        <strong>Понедельник - Пятница</strong>
+                        <p>8:00 – 23:00</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Суббота - Воскресенье</strong>
+                        <p>9:00 – 00:00</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Форма обратной связи -->
+            <div class="contact-form-section">
+                <h2><i class="fas fa-comment-alt"></i> Написать нам</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" placeholder="Введите ваше имя" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Введите ваш email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" placeholder="Введите ваше сообщение..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        <i class="fas fa-paper-plane"></i> Отправить сообщение
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-mug-hot"></i> Самей
+            </div>
+            <div class="footer-info">
+                <p>© 2025 Интернет-кофейня «Самей»</p>
+                <p>Сделано с <i class="fas fa-heart" style="color: #ff6b6b;"></i> к кофе</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-nav">
+            <a href="index.html">Главная</a>
+            <a href="menu.html">Меню</a>
+            <a href="about.html">О нас</a>
+            <a href="events.html">События</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

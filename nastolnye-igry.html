@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вечер настольных игр | Кофейня "Самей"</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f1e8;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #8B4513;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #D2B48C;
+            padding-bottom: 15px;
+        }
+
+        .event-meta {
+            background-color: #FFF8DC;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .meta-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .meta-icon {
+            font-size: 24px;
+            margin-right: 15px;
+            color: #8B4513;
+        }
+
+        .description {
+            font-size: 18px;
+            margin: 25px 0;
+            line-height: 1.8;
+        }
+
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .game-card {
+            background-color: #FAF0E6;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .game-card h3 {
+            color: #8B4513;
+            margin-bottom: 10px;
+        }
+
+        .game-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .back-button {
+            display: inline-block;
+            background-color: #8B4513;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: #A0522D;
+        }
+
+        .games-image {
+            width: 100%;
+            height: 300px;
+            background-color: #D2B48C;
+            border-radius: 10px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8B4513;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .rules {
+            background-color: #FFF8DC;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .rules h3 {
+            color: #8B4513;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Вечер настольных игр</h1>
+
+    <div class="event-meta">
+        <div class="meta-item">
+            <div class="meta-icon">🕒</div>
+            <div>
+                <strong>Время:</strong> 16:00 – 22:00
+            </div>
+        </div>
+        <div class="meta-item">
+            <div class="meta-icon">📍</div>
+            <div>
+                <strong>Место:</strong> Кофейня "Самей"
+            </div>
+        </div>
+        <div class="meta-item">
+            <div class="meta-icon">👥</div>
+            <div>
+                <strong>Для кого:</strong> Компании от 2 до 8 человек
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="description">
+        Приглашаем всех любителей настольных игр провести уютный вечер в нашей кофейне!
+        У нас собрана большая коллекция игр на любой вкус: от классических до современных
+        хитов. Приходите один, с друзьями или семьей - наши администраторы помогут
+        подобрать игру и объяснят правила.
+    </div>
+
+    <div class="games-grid">
+        <div class="game-card">
+            <div class="game-icon">🎲</div>
+            <h3>Классические игры</h3>
+            <p>Шахматы, шашки, нарды, мафия, Uno, Jenga, скрабл</p>
+            <p><em>Для 2-10 игроков</em></p>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">🏰</div>
+            <h3>Стратегии</h3>
+            <p>Колонизаторы, Каркассон, Ticket to Ride, Монополия</p>
+            <p><em>Для 2-5 игроков</em></p>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">😄</div>
+            <h3>Для веселой компании</h3>
+            <p>Алиас, Крокодил, Экивоки, Имаджинариум, Данетки</p>
+            <p><em>Для 4-12 игроков</em></p>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">🧩</div>
+            <h3>Кооперативные игры</h3>
+            <p>Пандемия, Запретный остров, Манчкин, Кодовые имена</p>
+            <p><em>Для 2-8 игроков</em></p>
+        </div>
+    </div>
+
+    <div class="rules">
+        <h3>Правила и условия:</h3>
+        <p>• Игротека доступна бесплатно при заказе напитков или десертов</p>
+        <p>• Можно приходить со своими играми</p>
+        <p>• Мы проводим мини-турниры с призами каждую неделю</p>
+        <p>• Есть игры для детей разных возрастов</p>
+        <p>• Наш администратор всегда поможет с выбором игры и объяснит правила</p>
+    </div>
+
+    <p><strong>Каждую среду - турнир по настольным играм с призами!</strong>
+        Расписание турниров уточняйте на нашей странице в социальных сетях или по телефону.</p>
+
+    <a href="events.html" class="back-button">← Вернуться к событиям</a>
+</div>
+</body>
+</html>

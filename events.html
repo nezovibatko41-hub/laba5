@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>События | Кофейня Самей</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .event-image {
+            height: 150px;
+            overflow: hidden;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        .event-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .event-card:hover .event-image img {
+            transform: scale(1.1);
+        }
+
+        /* Стиль для кнопки Подробнее */
+        .details-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #c76e1e, #ff9f43);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            margin-top: 15px;
+            box-shadow: 0 4px 12px rgba(199, 110, 30, 0.3);
+        }
+
+        .details-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(199, 110, 30, 0.5);
+            background: linear-gradient(135deg, #ff9f43, #c76e1e);
+        }
+
+        .details-button i {
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header class="page-hero">
+    <div class="brand-title">Самей</div>
+    <nav class="nav">
+        <ul class="nav-list">
+            <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+            <li><a href="menu.html"><i class="fas fa-coffee"></i> Меню</a></li>
+            <li><a href="about.html"><i class="fas fa-info-circle"></i> О нас</a></li>
+            <li><a href="events.html" class="active"><i class="fas fa-calendar-alt"></i> События</a></li>
+            <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+            <li><a href="contacts.html"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-hero-content">
+        <h1>Наши события</h1>
+        <p>Каждую неделю в нашей кофейне происходят интересные мероприятия: мастер-классы, концерты, встречи и многое другое.</p>
+
+        <div class="next-event">
+            <div class="event-badge">
+                <span class="event-date">Следующее событие: 10 мая</span>
+                <span class="event-title">Дегустация эфиопского кофе</span>
+            </div>
+        </div>
+
+        <div class="event-types">
+            <div class="event-type">
+                <i class="fas fa-music"></i>
+                <span>Музыкальные вечера</span>
+            </div>
+            <div class="event-type">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Мастер-классы</span>
+            </div>
+            <div class="event-type">
+                <i class="fas fa-glass-cheers"></i>
+                <span>Дегустации</span>
+            </div>
+            <div class="event-type">
+                <i class="fas fa-gamepad"></i>
+                <span>Игровые вечера</span>
+            </div>
+        </div>
+
+        <div class="hero-cta">
+            <a href="#events-list" class="btn">
+                <i class="fas fa-calendar-check"></i> Расписание событий
+            </a>
+        </div>
+    </div>
+
+    <div class="event-icons">
+        <i class="fas fa-guitar"></i>
+        <i class="fas fa-book"></i>
+        <i class="fas fa-palette"></i>
+    </div>
+</header>
+
+<section class="content-section">
+    <div class="container">
+        <div class="events-grid">
+            <!-- Дегустация нового зерна -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="day">10</span>
+                    <span class="month">мая</span>
+                </div>
+                <div class="event-content">
+                    <h3><i class="fas fa-coffee"></i> Дегустация нового зерна</h3>
+                    <p>Попробуйте наш новый сорт кофе из Эфиопии с яркими фруктовыми нотами.</p>
+                    <p class="event-time"><i class="fas fa-clock"></i> 18:00 - 21:00</p>
+                    <p class="event-place"><i class="fas fa-map-marker-alt"></i> Кофейня "Самей"</p>
+
+                    <div class="event-image">
+                        <img src="images/tasting.jpg" alt="Дегустация кофе">
+                    </div>
+
+                    <!-- Кнопка Подробнее -->
+                    <a href="degustaciya.html" class="details-button">
+                        <i class="fas fa-info-circle"></i> Подробнее
+                    </a>
+                </div>
+            </div>
+
+            <!-- Мастер-класс по латте-арту -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="day">15</span>
+                    <span class="month">мая</span>
+                </div>
+                <div class="event-content">
+                    <h3><i class="fas fa-graduation-cap"></i> Мастер-класс по латте-арту</h3>
+                    <p>Научитесь создавать красивые рисунки на кофе с нашим профессиональным бариста.</p>
+                    <p class="event-time"><i class="fas fa-clock"></i> 15:00 - 17:00</p>
+                    <p class="event-place"><i class="fas fa-map-marker-alt"></i> Кофейня "Самей"</p>
+
+                    <div class="event-image">
+                        <img src="images/masterclass.jpg" alt="Мастер-класс по латте-арту">
+                    </div>
+
+                    <!-- Кнопка Подробнее -->
+                    <a href="master-klass.html" class="details-button">
+                        <i class="fas fa-info-circle"></i> Подробнее
+                    </a>
+                </div>
+            </div>
+
+            <!-- Музыкальные пятницы -->
+            <div class="event-card">
+                <div class="event-date weekly">
+                    <i class="fas fa-redo-alt"></i>
+                    <span>Каждую</span>
+                    <span>Пятницу</span>
+                </div>
+                <div class="event-content">
+                    <h3><i class="fas fa-music"></i> Музыкальные пятницы</h3>
+                    <p>Живая музыка, уютная атмосфера и специальные напитки каждую пятницу.</p>
+                    <p class="event-time"><i class="fas fa-clock"></i> 19:00 - 23:00</p>
+                    <p class="event-place"><i class="fas fa-map-marker-alt"></i> Кофейня "Самей"</p>
+
+                    <div class="event-image">
+                        <img src="images/music-night.jpg" alt="Музыкальный вечер">
+                    </div>
+
+                    <!-- Кнопка Подробнее -->
+                    <a href="muzykalnye-pyatnitsy.html" class="details-button">
+                        <i class="fas fa-info-circle"></i> Подробнее
+                    </a>
+                </div>
+            </div>
+
+            <!-- Скидка на авторские напитки -->
+            <div class="event-card">
+                <div class="event-date sale">
+                    <i class="fas fa-percentage"></i>
+                    <span>Скидка</span>
+                    <span>20%</span>
+                </div>
+                <div class="event-content">
+                    <h3><i class="fas fa-gift"></i> Скидка на авторские напитки</h3>
+                    <p>Специальное предложение на все авторские напитки весь май.</p>
+                    <p class="event-time"><i class="fas fa-calendar"></i> Весь май</p>
+                    <p class="event-place"><i class="fas fa-tag"></i> Только в нашей кофейне</p>
+
+                    <div class="event-image">
+                        <img src="images/special-drinks.jpg" alt="Авторские напитки">
+                    </div>
+
+                    <!-- Кнопка Подробнее -->
+                    <a href="skidka.html" class="details-button">
+                        <i class="fas fa-info-circle"></i> Подробнее
+                    </a>
+                </div>
+            </div>
+
+            <!-- Литературный вечер -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="day">25</span>
+                    <span class="month">мая</span>
+                </div>
+                <div class="event-content">
+                    <h3><i class="fas fa-book"></i> Литературный вечер</h3>
+                    <p>Встреча с местными авторами, чтение произведений и обсуждение за чашкой кофе.</p>
+                    <p class="event-time"><i class="fas fa-clock"></i> 17:00 - 20:00</p>
+                    <p class="event-place"><i class="fas fa-map-marker-alt"></i> Кофейня "Самей"</p>
+
+                    <div class="event-image">
+                        <img src="images/literary-evening.jpg" alt="Литературный вечер">
+                    </div>
+
+                    <!-- Кнопка Подробнее -->
+                    <a href="literaturnyy-vecher.html" class="details-button">
+                        <i class="fas fa-info-circle"></i> Подробнее
+                    </a>
+                </div>
+            </div>
+
+            <!-- Настольные игры -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="day">30</span>
+                    <span class="month">мая</span>
+                </div>
+                <div class="event-content">
+                    <h3><i class="fas fa-gamepad"></i> Настольные игры</h3>
+                    <p>Вечер настольных игр. Большая коллекция игр для любой компании.</p>
+                    <p class="event-time"><i class="fas fa-clock"></i> 16:00 - 22:00</p>
+                    <p class="event-place"><i class="fas fa-map-marker-alt"></i> Кофейня "Самей"</p>
+
+                    <div class="event-image">
+                        <img src="images/board-games.jpg" alt="Настольные игры">
+                    </div>
+
+                    <!-- Кнопка Подробнее -->
+                    <a href="nastolnye-igry.html" class="details-button">
+                        <i class="fas fa-info-circle"></i> Подробнее
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-mug-hot"></i> Самей
+            </div>
+            <div class="footer-info">
+                <p>© 2025 Интернет-кофейня «Самей»</p>
+                <p>Сделано с <i class="fas fa-heart" style="color: #ff6b6b;"></i> к кофе</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-nav">
+            <a href="index.html">Главная</a>
+            <a href="menu.html">Меню</a>
+            <a href="about.html">О нас</a>
+            <a href="events.html">События</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<style>
+    .event-date.weekly,
+    .event-date.sale {
+        background: linear-gradient(135deg, #e74c3c, #e67e22);
+        padding: 12px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: 600;
+        font-size: 14px;
+    }
+
+    .event-date.weekly i,
+    .event-date.sale i {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .events-grid {
+        gap: 20px;
+    }
+</style>
+</body>
+</html>

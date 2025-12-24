@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея | Кофейня Самей</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gallery-image {
+            height: 180px;
+            overflow: hidden;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .gallery-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover .gallery-image img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+<header class="page-hero">
+    <div class="brand-title">Самей</div>
+    <nav class="nav">
+        <ul class="nav-list">
+            <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+            <li><a href="menu.html"><i class="fas fa-coffee"></i> Меню</a></li>
+            <li><a href="about.html"><i class="fas fa-info-circle"></i> О нас</a></li>
+            <li><a href="events.html"><i class="fas fa-calendar-alt"></i> События</a></li>
+            <li><a href="gallery.html" class="active"><i class="fas fa-images"></i> Галерея</a></li>
+            <li><a href="contacts.html"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-hero-content">
+        <h1>Галерея кофейни</h1>
+        <p>Загляните в нашу жизнь через объектив фотокамеры. Интерьер, напитки, события и моменты счастья наших гостей.</p>
+
+        <div class="gallery-stats">
+            <div class="gallery-stat">
+                <span class="stat-number">120+</span>
+                <span class="stat-label">фотографий</span>
+            </div>
+            <div class="gallery-stat">
+                <span class="stat-number">5</span>
+                <span class="stat-label">категорий</span>
+            </div>
+            <div class="gallery-stat">
+                <span class="stat-number">2018</span>
+                <span class="stat-label">год начала</span>
+            </div>
+        </div>
+
+        <div class="photo-highlight">
+            <div class="highlight-item">
+                <i class="fas fa-camera"></i>
+                <span>Лучшие моменты</span>
+            </div>
+            <div class="highlight-item">
+                <i class="fas fa-coffee"></i>
+                <span>Арт в чашке</span>
+            </div>
+            <div class="highlight-item">
+                <i class="fas fa-smile"></i>
+                <span>Счастливые гости</span>
+            </div>
+        </div>
+
+        <div class="hero-cta">
+            <a href="#gallery-grid" class="btn">
+                <i class="fas fa-images"></i> Смотреть галерею
+            </a>
+        </div>
+    </div>
+
+    <div class="floating-photos">
+        <div class="photo-frame photo-1">
+            <i class="fas fa-image"></i>
+        </div>
+        <div class="photo-frame photo-2">
+            <i class="fas fa-image"></i>
+        </div>
+        <div class="photo-frame photo-3">
+            <i class="fas fa-image"></i>
+        </div>
+    </div>
+</header>
+
+<section class="content-section">
+    <div class="container">
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">Все фото</button>
+            <button class="filter-btn" data-filter="interior">Интерьер</button>
+            <button class="filter-btn" data-filter="coffee">Кофе</button>
+            <button class="filter-btn" data-filter="team">Команда</button>
+            <button class="filter-btn" data-filter="events">События</button>
+        </div>
+
+        <div class="gallery-grid">
+            <!-- Interior -->
+            <div class="gallery-item" data-category="interior">
+                <div class="gallery-image">
+                    <img src="images/gallery-interior1.jpg" alt="Уютный зал кофейни">
+                    <span class="category-label">Интерьер</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Основной зал</h3>
+                    <p>Уютные кресла и тёплая атмосфера</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="interior">
+                <div class="gallery-image">
+                    <img src="images/gallery-interior2.jpg" alt="Барная стойка">
+                    <span class="category-label">Интерьер</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Профессиональная стойка</h3>
+                    <p>Место, где готовят ваш кофе</p>
+                </div>
+            </div>
+
+            <!-- Coffee -->
+            <div class="gallery-item" data-category="coffee">
+                <div class="gallery-image">
+                    <img src="images/gallery-coffee1.jpg" alt="Эспрессо крупным планом">
+                    <span class="category-label">Кофе</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Идеальный эспрессо</h3>
+                    <p>С густой крема и насыщенным вкусом</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="coffee">
+                <div class="gallery-image">
+                    <img src="images/gallery-coffee2.jpg" alt="Латте с рисунком">
+                    <span class="category-label">Кофе</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Латте с рисунком</h3>
+                    <p>Искусство в каждой чашке</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="coffee">
+                <div class="gallery-image">
+                    <img src="images/gallery-coffee3.jpg" alt="Капучино">
+                    <span class="category-label">Кофе</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Нежный капучино</h3>
+                    <p>С воздушной молочной пенкой</p>
+                </div>
+            </div>
+
+            <!-- Team -->
+            <div class="gallery-item" data-category="team">
+                <div class="gallery-image">
+                    <img src="images/gallery-team1.jpg" alt="Наши бариста">
+                    <span class="category-label">Команда</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Профессиональная команда</h3>
+                    <p>Наши бариста за работой</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="team">
+                <div class="gallery-image">
+                    <img src="images/gallery-team2.jpg" alt="Обучение бариста">
+                    <span class="category-label">Команда</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Процесс обучения</h3>
+                    <p>Постоянное повышение квалификации</p>
+                </div>
+            </div>
+
+            <!-- Events -->
+            <div class="gallery-item" data-category="events">
+                <div class="gallery-image">
+                    <img src="images/gallery-events1.jpg" alt="Дегустация кофе">
+                    <span class="category-label">События</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Дегустация кофе</h3>
+                    <p>Наши гости пробуют новые сорта</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="events">
+                <div class="gallery-image">
+                    <img src="images/gallery-events2.jpg" alt="Мастер-класс по латте-арту">
+                    <span class="category-label">События</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Мастер-класс по латте-арту</h3>
+                    <p>Учимся создавать красивые рисунки</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="events">
+                <div class="gallery-image">
+                    <img src="images/music-night.jpg" alt="Музыкальный вечер">
+                    <span class="category-label">События</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Живая музыка</h3>
+                    <p>Музыкальные пятницы в нашей кофейне</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="interior">
+                <div class="gallery-image">
+                    <img src="images/gallery-terrace.jpg" alt="Летняя терраса">
+                    <span class="category-label">Интерьер</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Терраса</h3>
+                    <p>Уютное место на открытом воздухе</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="coffee">
+                <div class="gallery-image">
+                    <img src="images/gallery-raf.jpg" alt="Раф кофе">
+                    <span class="category-label">Кофе</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Сливочный раф</h3>
+                    <p>Нежный и ароматный напиток</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="team">
+                <div class="gallery-image">
+                    <img src="images/gallery-teamwork.jpg" alt="Командная работа">
+                    <span class="category-label">Команда</span>
+                </div>
+                <div class="photo-info">
+                    <h3>Совместная работа</h3>
+                    <p>Наша команда всегда работает слаженно</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-mug-hot"></i> Самей
+            </div>
+            <div class="footer-info">
+                <p>© 2025 Интернет-кофейня «Самей»</p>
+                <p>Сделано с <i class="fas fa-heart" style="color: #ff6b6b;"></i> к кофе</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-nav">
+            <a href="index.html">Главная</a>
+            <a href="menu.html">Меню</a>
+            <a href="about.html">О нас</a>
+            <a href="events.html">События</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

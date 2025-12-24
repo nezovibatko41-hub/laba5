@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Литературный вечер | Кофейня "Самей"</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f1e8;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #8B4513;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #D2B48C;
+            padding-bottom: 15px;
+        }
+
+        .event-meta {
+            background-color: #FFF8DC;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .meta-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .meta-icon {
+            font-size: 24px;
+            margin-right: 15px;
+            color: #8B4513;
+        }
+
+        .description {
+            font-size: 18px;
+            margin: 25px 0;
+            line-height: 1.8;
+        }
+
+        .authors {
+            background-color: #FAF0E6;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+        }
+
+        .authors h3 {
+            color: #8B4513;
+            margin-bottom: 15px;
+        }
+
+        .author-card {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #D2B48C;
+        }
+
+        .author-card:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .author-img {
+            width: 80px;
+            height: 80px;
+            background-color: #8B4513;
+            border-radius: 50%;
+            margin-right: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .back-button {
+            display: inline-block;
+            background-color: #8B4513;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: #A0522D;
+        }
+
+        .literature-image {
+            width: 100%;
+            height: 300px;
+            background-color: #D2B48C;
+            border-radius: 10px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8B4513;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .program {
+            background-color: #FFF8DC;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .program h3 {
+            color: #8B4513;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Литературный вечер</h1>
+
+    <div class="event-meta">
+        <div class="meta-item">
+            <div class="meta-icon">🕒</div>
+            <div>
+                <strong>Время:</strong> 17:00 – 20:00
+            </div>
+        </div>
+        <div class="meta-item">
+            <div class="meta-icon">📍</div>
+            <div>
+                <strong>Место:</strong> Кофейня "Самей"
+            </div>
+        </div>
+        <div class="meta-item">
+            <div class="meta-icon">📖</div>
+            <div>
+                <strong>Тема:</strong> "Современная городская проза"
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="description">
+        Приглашаем всех любителей литературы на наш уютный литературный вечер.
+        Встретьтесь с местными авторами, услышите живые чтения новых произведений
+        и поучаствуйте в дискуссиях о современной литературе. Идеальная атмосфера
+        для вдумчивого общения за чашкой ароматного кофе.
+    </div>
+
+    <div class="authors">
+        <h3>Участники вечера:</h3>
+
+        <div class="author-card">
+            <div class="author-img">МК</div>
+            <div>
+                <h4>Мария Ковалева</h4>
+                <p>Автор романа "Городские сны", лауреат премии "Новая проза 2023".
+                    Прочтет отрывки из новой повести "Метро в 6 утра".</p>
+            </div>
+        </div>
+
+        <div class="author-card">
+            <div class="author-img">АС</div>
+            <div>
+                <h4>Алексей Семенов</h4>
+                <p>Поэт и прозаик, автор сборника рассказов "Окна на север".
+                    Представит новые стихотворения из готовящегося сборника.</p>
+            </div>
+        </div>
+
+        <div class="author-card">
+            <div class="author-img">ЕП</div>
+            <div>
+                <h4>Елена Петрова</h4>
+                <p>Дебютировала в 2022 году с романом "Тихие улицы", номинант
+                    литературных премий. Расскажет о процессе работы над новой книгой.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="program">
+        <h3>Программа вечера:</h3>
+        <p>17:00 - 17:30 - Знакомство, welcome-кофе</p>
+        <p>17:30 - 18:30 - Чтение произведений авторами</p>
+        <p>18:30 - 19:15 - Дискуссия "Город в современной литературе"</p>
+        <p>19:15 - 20:00 - Неформальное общение, автограф-сессия</p>
+    </div>
+
+    <p><strong>Участие бесплатное.</strong> Количество мест ограничено. Для участия
+        желательна предварительная регистрация по телефону: +7 (473) 123-45-67</p>
+    <p>На вечере можно будет приобрести книги авторов с автографами.</p>
+
+    <a href="events.html" class="back-button">← Вернуться к событиям</a>
+</div>
+</body>
+</html>

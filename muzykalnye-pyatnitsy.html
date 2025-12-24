@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Музыкальные пятницы | Кофейня "Самей"</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f1e8;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #8B4513;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #D2B48C;
+            padding-bottom: 15px;
+        }
+
+        .event-meta {
+            background-color: #FFF8DC;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .meta-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .meta-icon {
+            font-size: 24px;
+            margin-right: 15px;
+            color: #8B4513;
+        }
+
+        .description {
+            font-size: 18px;
+            margin: 25px 0;
+            line-height: 1.8;
+        }
+
+        .schedule {
+            background-color: #FAF0E6;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+        }
+
+        .schedule h3 {
+            color: #8B4513;
+            margin-bottom: 15px;
+        }
+
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .schedule-table th, .schedule-table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #D2B48C;
+        }
+
+        .schedule-table th {
+            background-color: #FFF8DC;
+            color: #8B4513;
+        }
+
+        .back-button {
+            display: inline-block;
+            background-color: #8B4513;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: #A0522D;
+        }
+
+        .music-image {
+            width: 100%;
+            height: 300px;
+            background-color: #D2B48C;
+            border-radius: 10px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8B4513;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .drinks-list {
+            background-color: #FFF8DC;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .drinks-list h3 {
+            color: #8B4513;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Музыкальные пятницы</h1>
+
+    <div class="event-meta">
+        <div class="meta-item">
+            <div class="meta-icon">🕒</div>
+            <div>
+                <strong>Время:</strong> 19:00 – 23:00 (каждую пятницу)
+            </div>
+        </div>
+        <div class="meta-item">
+            <div class="meta-icon">📍</div>
+            <div>
+                <strong>Место:</strong> Кофейня "Самей"
+            </div>
+        </div>
+        <div class="meta-item">
+            <div class="meta-icon">🎵</div>
+            <div>
+                <strong>Формат:</strong> Живая музыка
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="description">
+        Каждую пятницу наша кофейня превращается в уютную музыкальную площадку.
+        Вас ждут выступления талантливых местных музыкантов, акустические каверы
+        и авторские композиции в расслабляющей атмосфере. Идеальное место, чтобы
+        начать выходные с хорошей музыки и отличного кофе.
+    </div>
+
+    <div class="schedule">
+        <h3>Расписание на май:</h3>
+        <table class="schedule-table">
+            <tr>
+                <th>Дата</th>
+                <th>Исполнитель</th>
+                <th>Жанр</th>
+            </tr>
+            <tr>
+                <td>10 мая</td>
+                <td>Дуэт "Кофейные струны"</td>
+                <td>Акустический рок, каверы</td>
+            </tr>
+            <tr>
+                <td>17 мая</td>
+                <td>Анна Смирнова</td>
+                <td>Джаз, соул</td>
+            </tr>
+            <tr>
+                <td>24 мая</td>
+                <td>Группа "Urban Sound"</td>
+                <td>Инди-поп, авторская музыка</td>
+            </tr>
+            <tr>
+                <td>31 мая</td>
+                <td>Open Mic Night</td>
+                <td>Разные жанры (открытая сцена)</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="drinks-list">
+        <h3>Специальные напитки музыкальных пятниц:</h3>
+        <p>• "Музыкальный мохито" - освежающий безалкогольный мохито с лаймом и мятой</p>
+        <p>• "Джазовый латте" - латте с сиропом карамели и щепоткой морской соли</p>
+        <p>• "Рок-н-ролл раф" - раф кофе с апельсиновым сиропом и корицей</p>
+        <p>• "Акустический чай" - авторский чайный микс с ягодами и травами</p>
+    </div>
+
+    <p><strong>Вход свободный!</strong> Бронирование столиков рекомендуется, особенно
+        на первые ряды. Телефон для брони: +7 (473) 123-45-67</p>
+
+    <a href="events.html" class="back-button">← Вернуться к событиям</a>
+</div>
+</body>
+</html>
